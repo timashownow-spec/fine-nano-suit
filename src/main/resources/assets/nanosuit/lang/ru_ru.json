@@ -1,0 +1,13 @@
+{
+  "item.nanosuit.nano_suit": "Нано-костюм",
+  "itemGroup.nanosuit": "Нано-костюм",
+  "gui.nanosuit.title": "Слот нано-костюма",
+  "tooltip.nanosuit.suit": "Кладётся в отдельный нано-слот",
+  "tooltip.nanosuit.keys": "N — открыть слот, G — активировать",
+  "msg.nanosuit.on": "Нано-костюм: АКТИВЕН",
+  "msg.nanosuit.off": "Нано-костюм: ОТКЛЮЧЁН",
+  "msg.nanosuit.no_suit": "В слоте нет нано-костюма (нажмите N)",
+  "key.categories.nanosuit": "Нано-костюм",
+  "key.nanosuit.toggle": "Включить/выключить нано-костюм",
+  "key.nanosuit.open": "Открыть слот нано-костюма"
+}

@@ -1,0 +1,13 @@
+{
+  "item.nanosuit.nano_suit": "Nano Suit",
+  "itemGroup.nanosuit": "Nano Suit",
+  "gui.nanosuit.title": "Nano Suit Slot",
+  "tooltip.nanosuit.suit": "Put it into the dedicated nano slot",
+  "tooltip.nanosuit.keys": "N - open slot, G - activate",
+  "msg.nanosuit.on": "Nano suit: ONLINE",
+  "msg.nanosuit.off": "Nano suit: OFFLINE",
+  "msg.nanosuit.no_suit": "No nano suit in the slot (press N)",
+  "key.categories.nanosuit": "Nano Suit",
+  "key.nanosuit.toggle": "Toggle nano suit",
+  "key.nanosuit.open": "Open nano suit slot"
+}
